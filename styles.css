@@ -1,0 +1,139 @@
+/* --- CSS BASE CORREGIDO --- */
+body {
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  padding: 20px;
+  margin: 0;
+}
+
+header {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.item {
+  padding: 10px;
+  background: white;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.btn {
+  padding: 8px 12px;
+  background: #ffd400;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.red {
+  background: #ff6666;
+  color: white;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+}
+
+.box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 450px;
+  text-align: center;
+}
+
+/* Buscador */
+#search {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 250px;
+}
+
+/* Categorías */
+.categories {
+  padding: 15px 0;
+  text-align: center;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  margin-bottom: 20px;
+}
+
+.categories button {
+  margin: 0 5px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  background: #f0f0f0;
+  cursor: pointer;
+}
+
+.categories button.active {
+  background: #ffd400;
+  border-color: #ffd400;
+}
+
+/* Imagen de producto */
+.item img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+/* Factura (QR + bolt11) */
+#invoice-qr {
+  width: 250px;
+  height: 250px;
+  margin: 20px auto;
+  display: block;
+}
+
+#invoice-bolt {
+  word-break: break-all;
+  background: #f1f1f1;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 15px 0;
+  font-family: monospace;
+}
+
+/* Carrito + historial */
+#cart-items div,
+#history-items div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+}
+
+#cart-items button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.2em;
+}
+
+.modal .btn {
+  margin: 10px 5px 0 5px;
+}
